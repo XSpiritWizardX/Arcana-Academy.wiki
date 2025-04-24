@@ -2,10 +2,15 @@
 
 ## Feature One
 
-## feature Two
+## Feature Two
 
 ## Feature three
 
 ## Feature four
+
+## Feature five
+
+## Feature six
+
 
 ### END OF WIKI PAGE
